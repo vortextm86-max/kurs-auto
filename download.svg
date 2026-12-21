@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="544" height="120" viewBox="0 0 544 120" role="img" aria-label="Скачать APK 0.1.95 для Android 7.0 и новее">
+<svg xmlns="http://www.w3.org/2000/svg" width="544" height="120" viewBox="0 0 544 120" role="img" aria-label="Скачать APK 0.1.96 для Android 7.0 и новее">
   <rect x="1" y="1" width="542" height="118" rx="36" fill="#dbf88a" stroke="#a6c960" stroke-width="2"/>
   <path d="M70 31v38m-16-15 16 16 16-16M43 67v9a8 8 0 0 0 8 8h38a8 8 0 0 0 8-8v-9" fill="none" stroke="#152211" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
   <g font-family="Arial,DejaVu Sans,sans-serif" fill="#101b10">
     <text x="124" y="55" font-weight="700" font-size="34">Скачать APK</text>
     <text x="125" y="88" font-size="23">Android 7.0 и новее</text>
     <rect x="375" y="32" width="132" height="56" rx="22" fill="#152211"/>
-    <text x="441" y="69" text-anchor="middle" font-size="26" font-weight="700" fill="#dbf88a">0.1.95</text>
+    <text x="441" y="69" text-anchor="middle" font-size="26" font-weight="700" fill="#dbf88a">0.1.96</text>
   </g>
 </svg>
