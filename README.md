@@ -8,7 +8,8 @@
 <p align="center">
   <a href="https://kurs-auto.ru/video/?utm_source=github"><b>Смотреть обзор за 72 секунды</b></a> ·
   <a href="https://kurs-auto.ru/ustanovka/?utm_source=github">Как установить</a> ·
-  <a href="https://github.com/vortextm86-max/kurs-auto/releases/latest">Последний выпуск</a>
+  <a href="https://github.com/vortextm86-max/kurs-auto/releases/latest">Последний выпуск</a> ·
+  <a href="https://4pda.to/forum/index.php?showtopic=1132078">Обсудить на 4PDA</a>
 </p>
 
 ## Что нового в 0.3.00
@@ -68,6 +69,8 @@
 [Сравнить версии](https://kurs-auto.ru/?utm_source=github#versions) · [Условия использования](https://kurs-auto.ru/terms/?utm_source=github) · [Конфиденциальность](https://kurs-auto.ru/privacy/?utm_source=github)
 
 ## Предложения и вопросы
+
+Поделитесь снимком своего главного экрана на 4PDA. Чего вам не хватает в «Курсе»? Предложения рассмотрим для следующих обновлений.
 
 В «Настройках» выберите «Написать разработчику». Если вопрос касается показаний, укажите модель магнитолы, версию Android, модель и год автомобиля.
 
