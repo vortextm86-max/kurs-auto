@@ -1,21 +1,23 @@
+<a id="start-here"></a>
+
 # Курс - автомобильный лаунчер для Android-магнитол
+
+<p align="center">
+  <a href="https://github.com/vortextm86-max/kurs-auto/releases/download/v0.3.01.2/Kurs-0.3.01.2.apk"><img src="download.svg" width="280" alt="Скачать «Курс» 0.3.01.2 для Android 7.0 и новее"></a>
+  <a href="https://kurs-auto.ru/video/?utm_source=github"><img src="nav/go-video.svg" width="138" alt="Видеообзоры «Курса»"></a>
+  <a href="https://4pda.to/forum/index.php?showtopic=1132078"><img src="nav/go-forum.svg" width="138" alt="Обсудить «Курс» на 4PDA"></a>
+</p>
 
 На главном экране «Курса» рядом видны скорость по GPS, подсказка навигатора и кнопки плеера. Можно сменить трек и по-прежнему видеть следующий поворот.
 
 [![Главный экран «Курса» на магнитоле. Спидометр и музыка, крупная стрелка поворота, плеер рядом с подсказкой навигатора](kurs-guide.gif)](lesson-01.md)
 
 <p align="center">
-  <a href="https://github.com/vortextm86-max/kurs-auto/releases/download/v0.3.01.2/Kurs-0.3.01.2.apk"><img src="download.svg" width="272" alt="Скачать Курс 0.3.01.2 для Android 7.0 и новее"></a>
+  <a href="#lessons"><img src="nav/go-guide.svg" width="138" alt="Уроки по настройке «Курса»"></a>
+  <a href="#panels"><img src="nav/go-panels.svg" width="138" alt="Как изменить размеры панелей и открыть навигатор"></a>
+  <a href="#volume"><img src="nav/go-volume.svg" width="138" alt="Громкость в зависимости от скорости"></a>
+  <a href="#access"><img src="nav/go-access.svg" width="138" alt="Что доступно бесплатно и что открывает полная версия"></a>
 </p>
-<p align="center">
-  <a href="lesson-01.md"><b>Настроить экран по шагам</b></a> ·
-  <a href="https://4pda.to/forum/index.php?showtopic=1132078"><b>Обсудить на 4PDA</b></a> ·
-  <a href="https://kurs-auto.ru/video/?utm_source=github">Смотреть обзор</a>
-</p>
-
-[Настройка главного экрана](#lessons) · [Две панели и два окна Android](#panels) · [Громкость по скорости](#volume)
-
-[Как установить](https://kurs-auto.ru/ustanovka/?utm_source=github) · [Что нового в 0.3.01.2](https://github.com/vortextm86-max/kurs-auto/releases/tag/v0.3.01.2) · [Бесплатная и полная версии](#access)
 
 <a id="lessons"></a>
 
@@ -27,7 +29,11 @@
 
 [![Раскладка «Радиорубка». Сравнение расположения карточек с полной заменой темы в мастере «Курса»](kurs01-look.gif)](lesson-01.md)
 
-[Открыть все пять примеров](lesson-01.md) · [Прочитать и задать вопрос на 4PDA](https://4pda.to/forum/index.php?showtopic=1132078&view=findpost&p=146754505)
+<p align="center">
+  <a href="lesson-01.md"><img src="nav/go-lesson.svg" width="138" alt="Открыть все пять примеров первого урока"></a>
+  <a href="https://www.youtube.com/watch?v=dC23zObmKZU"><img src="nav/go-yt.svg" width="138" alt="Видеоурок о музыке и подсказках навигатора"></a>
+  <a href="https://4pda.to/forum/index.php?showtopic=1132078&amp;view=findpost&amp;p=146754505"><img src="nav/go-note.svg" width="138" alt="Задать вопрос к первому уроку на 4PDA"></a>
+</p>
 
 <a id="panels"></a>
 
@@ -146,10 +152,21 @@
 
 ## Вопросы и ваши варианты оформления
 
-[**Обсудить «Курс» на 4PDA**](https://4pda.to/forum/index.php?showtopic=1132078) · [Перейти к первому уроку](https://4pda.to/forum/index.php?showtopic=1132078&view=findpost&p=146754505)
+<p align="center">
+  <a href="https://4pda.to/forum/index.php?showtopic=1132078"><img src="nav/go-forum.svg" width="138" alt="Обсудить «Курс» на 4PDA"></a>
+  <a href="https://kurs-auto.ru/video/?utm_source=github"><img src="nav/go-video.svg" width="138" alt="Видеообзоры «Курса»"></a>
+  <a href="https://github.com/vortextm86-max/kurs-auto/releases/download/v0.3.01.2/Kurs-0.3.01.2.apk"><img src="download.svg" width="280" alt="Скачать «Курс» 0.3.01.2 для Android 7.0 и новее"></a>
+</p>
 
 Как вы расположили плеер, приборы и подсказки? Покажите свой экран и расскажите, чего вам не хватает. Перед публикацией скройте адреса, маршрут и уведомления. На магнитоле тема открывается из «Настроек» по кнопке «Обсудить на 4PDA».
 
 Для личного вопроса выберите «Настройки» → «Написать разработчику». Не публикуйте коды активации и сведения о заказе в открытой теме.
 
-[Сайт](https://kurs-auto.ru/?utm_source=github) · [Сравнение версий](https://kurs-auto.ru/?utm_source=github#versions) · [Условия использования](https://kurs-auto.ru/terms/?utm_source=github) · [Конфиденциальность](https://kurs-auto.ru/privacy/?utm_source=github)
+<p align="center">
+  <a href="https://kurs-auto.ru/?utm_source=github"><img src="nav/go-home.svg" width="138" alt="Официальный сайт «Курс»"></a>
+  <a href="https://kurs-auto.ru/ustanovka/?utm_source=github"><img src="nav/go-install.svg" width="138" alt="Как установить приложение"></a>
+  <a href="https://github.com/vortextm86-max/kurs-auto/releases/tag/v0.3.01.2"><img src="nav/go-release.svg" width="138" alt="Что нового в «Курсе» 0.3.01.2"></a>
+  <a href="#start-here"><img src="nav/go-top.svg" width="138" alt="К началу страницы"></a>
+</p>
+
+[Сравнение версий](https://kurs-auto.ru/?utm_source=github#versions) · [Условия использования](https://kurs-auto.ru/terms/?utm_source=github) · [Конфиденциальность](https://kurs-auto.ru/privacy/?utm_source=github)
