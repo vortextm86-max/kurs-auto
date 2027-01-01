@@ -47,6 +47,18 @@
   <a href="https://4pda.to/forum/index.php?showtopic=1132078&amp;view=findpost&amp;p=146754505"><img src="nav/go-note.svg" width="138" alt="Задать вопрос к первому уроку на 4PDA"></a>
 </p>
 
+### [Урок 2. Почему карта работает, а в «Курсе» нет скорости по GPS или подсказок поворота?](lesson-02.md)
+
+**Шаг 3 из 14.** Проверьте, разрешено ли «Курсу» получать точные координаты. Узнайте, что означает «Ожидаем данные» и почему для стрелки поворота и кнопок плеера нужен другой доступ.
+
+[![На шаге 3 мастера «Курса» крупным планом показаны статусы геолокации и GPS, затем открывается карточка навигации](kurs02-gps-status.gif)](lesson-02.md)
+
+<p align="center">
+  <a href="lesson-02.md"><img src="nav/go-lesson.svg" width="138" alt="Открыть урок 2 с тремя примерами настройки разрешений"></a>
+  <a href="https://www.youtube.com/watch?v=bIUTMz3te7M"><img src="nav/go-yt.svg" width="138" alt="Видеоурок о скорости по GPS и подсказках поворота"></a>
+  <a href="https://4pda.to/forum/index.php?showtopic=1132078&amp;view=findpost&amp;p=146764713"><img src="nav/go-note.svg" width="138" alt="Задать вопрос по проверке GPS и уведомлений в уроке 2 на 4PDA"></a>
+</p>
+
 <a id="panels"></a>
 
 ## Как изменить ширину панелей и открыть навигатор во втором окне
